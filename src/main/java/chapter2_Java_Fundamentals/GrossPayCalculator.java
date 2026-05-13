@@ -8,7 +8,7 @@
 
 
 // our project has a package so the package is imported
-package chapter2;
+package chapter2_Java_Fundamentals;
 
 import java.util.Scanner;
 
